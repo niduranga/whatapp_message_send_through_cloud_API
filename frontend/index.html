@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Cloud API Sender</title>
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+<body>
+<div class="container">
+    <h3>Send WhatsApp Message</h3>
+    <form action="../backend/send_message.php" method="POST">
+        <label for="phone">Recipient Phone Number (with Country Code):</label>
+        <input type="text" name="phone" id="phone" placeholder="e.g., 94771234567" required>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+</body>
+</html>
